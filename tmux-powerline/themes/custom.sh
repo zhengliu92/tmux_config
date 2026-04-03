@@ -59,7 +59,6 @@ fi
 if [ -z "$TMUX_POWERLINE_LEFT_STATUS_SEGMENTS" ]; then
 	TMUX_POWERLINE_LEFT_STATUS_SEGMENTS=(
 		"tmux_session_info 114 235"
-		"hostname 75 255"
 		"vcs_branch 134 255"
 	)
 fi
@@ -69,10 +68,8 @@ fi
 # shellcheck disable=SC1143,SC2128
 if [ -z "$TMUX_POWERLINE_RIGHT_STATUS_SEGMENTS" ]; then
 	TMUX_POWERLINE_RIGHT_STATUS_SEGMENTS=(
-		"pwd 60 183"
 		"cpu_usage 238 114"
 		"mem_usage 238 180 ${TMUX_POWERLINE_SEPARATOR_LEFT_THIN}"
-		"cn_date 239 153 ${TMUX_POWERLINE_SEPARATOR_LEFT_THIN}"
-		"cn_time 61 255"
+		"cn_datetime 61 255"
 	)
 fi
