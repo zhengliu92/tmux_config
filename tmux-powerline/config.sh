@@ -385,7 +385,7 @@
 	# Symbol when branch length exceeds max length
 	# export TMUX_POWERLINE_SEG_VCS_BRANCH_TRUNCATE_SYMBOL="…"
 	# Default branch symbol
-	export TMUX_POWERLINE_SEG_VCS_BRANCH_DEFAULT_SYMBOL=""
+	export TMUX_POWERLINE_SEG_VCS_BRANCH_DEFAULT_SYMBOL="🌿"
 	# Branch symbol for git repositories
 	# export TMUX_POWERLINE_SEG_VCS_BRANCH_GIT_SYMBOL="${TMUX_POWERLINE_SEG_VCS_BRANCH_DEFAULT_SYMBOL}"
 	# Branch symbol for hg/mercurial repositories
